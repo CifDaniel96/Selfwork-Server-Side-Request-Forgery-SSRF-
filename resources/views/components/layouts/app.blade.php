@@ -7,6 +7,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>{{config('app.name')}} - {{$title ?? ''}}</title>
     @vite(['resources/css/app.css'])
+    @livewireStyles
     {{$style ?? ''}}
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -37,5 +38,6 @@
 
     @vite(['resources/js/app.js'])
     {{$scripts ?? ''}}
+    @livewireScripts
 </body>
 </html>

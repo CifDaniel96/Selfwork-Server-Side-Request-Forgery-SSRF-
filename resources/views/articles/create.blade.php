@@ -16,6 +16,7 @@
                 <label for="title" class="form-label fw-semibold">Title</label>
                 <input type="text" class="form-control rounded-pill" id="title" placeholder="An interesting title here" name="title">
               </div>
+              <livewire:article-image-preview />
               <div class="mb-3">
                 <label for="editor" class="form-label fw-semibold">Content</label>
                 <div id="editor" style="height: 200px;"></div>
